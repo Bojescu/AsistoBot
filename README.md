@@ -7,7 +7,7 @@ AsistoBot is an AI-powered personal assistant built with Python, Flask, and Tele
 - ✅ **10 free questions** for every new user
 - 📁 **User tracking** using a simple `users.json` file
 - 💬 **Telegram Bot integration** with webhook (no polling)
-- 🌐 **Web interface** with modern HTML/CSS/JavaScript
+- 🌐 **Web interface** with modern HTML/CSS
 - 💸 **Subscription system** with PayPal:
   - **Standard** – 100 messages/month
   - **Premium** – 1000 messages/month
@@ -17,3 +17,4 @@ AsistoBot is an AI-powered personal assistant built with Python, Flask, and Tele
   - Sends warnings as users approach their quota
 - 📊 **Payment logs** stored in `paypal_subscription_logs.json`
 - 🔐 **Security & logic** for usage caps and plan enforcement
+
