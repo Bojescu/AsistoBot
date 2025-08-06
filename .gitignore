@@ -1,0 +1,26 @@
+# 🔐 Secret keys
+.env
+
+# 👤 Users and payments
+users.json
+paypal_logs.json
+paypal_subscription_logs.json
+
+# 🐍 Python-generated files
+__pycache__/
+*.pyc
+
+# 🛠️ Development files
+.vscode/
+.idea/
+*.log
+*.db
+
+# 🌐 Web interface
+*.html
+*.css
+*.js
+
+# 🖥️ System files
+.DS_Store
+Thumbs.db
